@@ -1,17 +1,37 @@
-# Привет, я Даниил! 👋
+# Hi there 👋
 
-## О себе
-- 🎓 Студент 
-- 💻 Изучаю C#, C++, python, javascript, html, css
-- 🌱 Сейчас я работаю над улучшением своих навыков в Git и GitHub
+I'm a passionate developer who loves building apps, websites, and games.  
+Mainly focused on game development with Unity 🎮 and also work with modern web & software technologies.  
 
-## Мои навыки
-- Python
-- Git
-- C#
-- Unity
-- Html
-- C++
-## Связаться со мной
-- сайт: incube.netlify.app
-- tg: @IbookG3
+---
+
+## 🚀 Tech Stack
+
+### 💻 Programming Languages & Tools:
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="40" height="40" />
+</p>
+
+---
+
+## 🎮 Game Development
+
+- Creating indie games with Unity Engine
+- Publishing projects on Google Play  
+👉 My Google Play Account (https://play.google.com/store/apps/developer?id=incubegames)
+
+---
+
+## 📬 Contact Me
+
+- Telegram: @ibookg3 (https://t.me/ibookg3) 
+
+---
+
+⭐️ Always learning and experimenting with new technologies.
