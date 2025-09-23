@@ -25,14 +25,12 @@ Mainly focused on game development with Unity 🎮 and also work with modern web
 - Creating indie games with Unity Engine
 - Publishing projects on Google Play
  
-👉 My Google Play Account (https://play.google.com/store/apps/developer?id=Incubegames)
-
+👉 My Google Play Account: <a href="https://play.google.com/store/apps/developer?id=Incubegames">Incube<a/>
 ---
 
 ## 📬 Contact Me
 
-- Telegram:  <a href="https://t.me/ibookg3">
-    alt="@ibookg3"<a/>@ibookg3 (https://t.me/ibookg3) 
+- Telegram: <a href="https://t.me/ibookg3">@IbookG3<a/>
 
 ---
 
